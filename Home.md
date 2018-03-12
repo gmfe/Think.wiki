@@ -1,5 +1,7 @@
 Welcome to the Think wiki!
 
+- [观麦最佳实践](./awesome-gm)
+
 ## 规范
 
 - [观麦git工作流规范](./git)
