@@ -8,3 +8,4 @@ Welcome to the Think wiki!
 - [npm规范](./npm)
 - [编程规范](./js)
 - [导航栏配置注意](./setting)
+- [icon规范](./icon)
