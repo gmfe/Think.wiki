@@ -12,5 +12,5 @@
 ## 关键轮廓线
 根据不同的图标形状类型摆放在不同的轮廓线上,可以使图标之间保持一致的视觉效果.
 为了向下兼容,旧图标不做处理,以下规则适用于新添加的图标;
-
+![image](https://user-images.githubusercontent.com/17408141/37634896-7801304e-2c33-11e8-998c-c1aa8650299d.png)
 轮廓线参考: (https://ant.design/docs/spec/icon-cn#%E5%85%B3%E9%94%AE%E8%BD%AE%E5%BB%93%E7%BA%BF)
