@@ -9,6 +9,8 @@
 
 如果发现没有相关类且理应抽出来的，发起讨论看怎么处理。
 
+--TODO 补充戴峰
+
 ## setTimeout setInterval
 
 能不用 setInterval 就不用，有性能问题。用 setTimeout 来模拟 setInterval。
