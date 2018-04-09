@@ -73,3 +73,7 @@ history.push({pathname: 'xx', query: {adsf: 'xx', adf: 2})
 // 取的时候要自己解开
 this.props.location.query.adf
 ```
+
+## 请求
+
+如果指是 undefined null ，Request 会自动清理 delete
